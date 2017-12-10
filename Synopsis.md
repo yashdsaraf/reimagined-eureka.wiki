@@ -36,17 +36,17 @@ Each build of a project in Plug n’ Code runs on a separate isolated docker ins
 ## Modules:
 
 ### Registration and login
-**a.Registration**
+**a. Registration**
 
 In this submodule, users enter their details such as their full name, e-mail ID, username (if any), password, etc. Only password hashes are stored in the database, passwords are never stored.
 
-**b.Login**
+**b. Login**
 
 In this submodule, users enter their username and password. The password is then hashed and the details are checked in the database, on a successful match a user is logged in.
 Forgot password functionality is provided where user will receive an authentication e-mail through which they can login and change their password, as well as remember login functionality is included where user’s credentials will be stored in cookies.
 
 ### Admin and users
-**a.Admin**
+**a. Admin**
 
 In this submodule, granting permissions will be handled, such as granting developer access to a normal user, approving a plugin to be published in the marketplace, etc.
 This module will also have access to user, plugin and project stats.
@@ -141,7 +141,7 @@ _End to end testing_
 _Integration testing_
 * For java (yet to decide)
 
-_Acceptance testing _
+_Acceptance testing_
 * For java (yet to decide)
 
 ## Conclusion:
